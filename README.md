@@ -1,16 +1,13 @@
-## Hi there 👋
+# Halo semua! 
 
-<!--
-**nadhinfitria/nadhinfitria** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Perkenalkan nama saya **Nadhin Fitria Nursyahida**.<br>
 
-Here are some ideas to get you started:
+Saya adalah **mahasiswa Matematika** di [Universitas Jenderal Soedirman](https://unsoed.ac.id/).<br>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Saya memiliki ketertarikan pada bidang **data, statistika, dan pengembangan diri melalui berbagai pengalaman baru**.<br>
+
+Saya pernah menjalani program magang di **Badan Pusat Statistik (BPS)**, di mana saya terlibat dalam pengolahan data, sensus, serta memahami bagaimana data digunakan untuk pengambilan keputusan.<br>
+
+Saat ini saya sedang mengikuti **Program Beasiswa Dicoding Camp 2026** sebagai bagian dari upaya saya untuk terus belajar, berkembang, dan memperluas pengalaman di bidang teknologi.<br>
+
+Jika ingin berkenalan atau berdiskusi, silakan terhubung dengan saya melalui [LinkedIn](https://www.linkedin.com/in/nadhin-fitria-nursyahida-6547602b4) ya!
